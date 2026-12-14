@@ -21,7 +21,7 @@
   "dependencies": {
     "@aws-sdk/client-sts": "^3.1185.0",
     "@aws-sdk/credential-providers": "^3.1185.0",
-    "@inquirer/prompts": "^8.8.2",
+    "@inquirer/prompts": "^9.0.0",
     "clui": "^0.3.6",
     "configstore": "^8.0.0",
     "figlet": "^1.13.0",
